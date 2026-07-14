@@ -1,8 +1,5 @@
 <VAST xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4.1"
     xsi:noNamespaceSchemaLocation="vast.xsd">
-    <script id="eppiocemhmnlbhjplcgkofciiegomcon" />
-    <script />
-    <script />
     <Ad id="95214815.139816680544256" sequence="1">
         <InLine>
             <AdSystem>FreeWheel</AdSystem>
