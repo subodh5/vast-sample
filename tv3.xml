@@ -1,0 +1,218 @@
+<VAST xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4.1" xsi:noNamespaceSchemaLocation="vast.xsd">
+<script id="eppiocemhmnlbhjplcgkofciiegomcon"/>
+<script/>
+<script/>
+<Ad id="95214815.140303974777856" sequence="1">
+<InLine>
+<AdSystem>FreeWheel</AdSystem>
+<AdTitle>Slate</AdTitle>
+<Error>
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214815&reid=1355712446&arid=0&async=0&iw=&uxnw=&uxss=&uxct=&et=e&cn=[ERRORCODE] ]]>
+</Error>
+<Impression id="FWi_95214815.0">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214815&reid=1355712446&arid=0&auid=&cn=defaultImpression&et=i&_cc=95214815,1355712446,,,1784002507,1&tpos=0&async=0&iw=&uxnw=&uxss=&uxct=&metr=121&init=1&vcid2=3205728-344371-M ]]>
+</Impression>
+<Impression id="FWi_95214815.0.1">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&cn=slotImpression&et=i&tpos=0&async=0&init=1&slid=0 ]]>
+</Impression>
+<Creatives>
+<Creative AdID="95214815" id="347832789">
+<Linear>
+<Duration>00:00:02</Duration>
+<TrackingEvents>
+<Tracking event="complete">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214815&reid=1355712446&arid=0&auid=&cn=complete&et=i&_cc=&tpos=0&async=0&init=1&iw=&uxnw=&uxss=&uxct=&metr=121 ]]>
+</Tracking>
+<Tracking event="firstQuartile">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214815&reid=1355712446&arid=0&auid=&cn=firstQuartile&et=i&_cc=&tpos=0&async=0&init=1&iw=&uxnw=&uxss=&uxct=&metr=121 ]]>
+</Tracking>
+<Tracking event="midpoint">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214815&reid=1355712446&arid=0&auid=&cn=midPoint&et=i&_cc=&tpos=0&async=0&init=1&iw=&uxnw=&uxss=&uxct=&metr=121 ]]>
+</Tracking>
+<Tracking event="thirdQuartile">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214815&reid=1355712446&arid=0&auid=&cn=thirdQuartile&et=i&_cc=&tpos=0&async=0&init=1&iw=&uxnw=&uxss=&uxct=&metr=121 ]]>
+</Tracking>
+<Tracking event="mute">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214815&reid=1355712446&arid=0&auid=&cn=_mute&et=s&_cc=&tpos=0&async=0 ]]>
+</Tracking>
+<Tracking event="unmute">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214815&reid=1355712446&arid=0&auid=&cn=_un-mute&et=s&_cc=&tpos=0&async=0 ]]>
+</Tracking>
+<Tracking event="playerCollapse">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214815&reid=1355712446&arid=0&auid=&cn=_collapse&et=s&_cc=&tpos=0&async=0 ]]>
+</Tracking>
+<Tracking event="playerExpand">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214815&reid=1355712446&arid=0&auid=&cn=_expand&et=s&_cc=&tpos=0&async=0 ]]>
+</Tracking>
+<Tracking event="pause">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214815&reid=1355712446&arid=0&auid=&cn=_pause&et=s&_cc=&tpos=0&async=0 ]]>
+</Tracking>
+<Tracking event="resume">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214815&reid=1355712446&arid=0&auid=&cn=_resume&et=s&_cc=&tpos=0&async=0 ]]>
+</Tracking>
+<Tracking event="rewind">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214815&reid=1355712446&arid=0&auid=&cn=_rewind&et=s&_cc=&tpos=0&async=0 ]]>
+</Tracking>
+<Tracking event="acceptInvitation">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214815&reid=1355712446&arid=0&auid=&cn=_accept-invitation&et=s&_cc=&tpos=0&async=0 ]]>
+</Tracking>
+<Tracking event="close">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214815&reid=1355712446&arid=0&auid=&cn=_close&et=s&_cc=&tpos=0&async=0 ]]>
+</Tracking>
+</TrackingEvents>
+<VideoClicks>
+<ClickTracking id="FWc_95214815.0">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214815&reid=1355712446&arid=0&auid=&cn=defaultClick&et=c&_cc=&tpos=0&async=0 ]]>
+</ClickTracking>
+</VideoClicks>
+<MediaFiles>
+<MediaFile bitrate="2466" delivery="progressive" height="1080" id="1355712446" type="video/mp4" width="1920">
+<![CDATA[ https://s1.fwmrm.net/m/1/381986/85/347832789/1355712446/Go3_2s_Filler_3_1783000063.mp4 ]]>
+</MediaFile>
+</MediaFiles>
+</Linear>
+</Creative>
+</Creatives>
+</InLine>
+</Ad>
+<Ad id="95214065.140303964072960" sequence="2">
+<InLine>
+<AdSystem>FreeWheel</AdSystem>
+<AdTitle>Ad 5</AdTitle>
+<Error>
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214065&reid=519153651&arid=0&async=0&iw=&uxnw=&uxss=&uxct=&et=e&cn=[ERRORCODE] ]]>
+</Error>
+<Impression id="FWi_95214065.0">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214065&reid=519153651&arid=0&auid=&cn=defaultImpression&et=i&_cc=95214065,519153651,,,1784002507,1&tpos=0&async=0&iw=&uxnw=&uxss=&uxct=&metr=121&init=1&vcid2=3205728-344371-M ]]>
+</Impression>
+<Creatives>
+<Creative AdID="95214065" id="131284590">
+<Linear>
+<Duration>00:00:06</Duration>
+<TrackingEvents>
+<Tracking event="complete">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214065&reid=519153651&arid=0&auid=&cn=complete&et=i&_cc=&tpos=0&async=0&init=1&iw=&uxnw=&uxss=&uxct=&metr=121 ]]>
+</Tracking>
+<Tracking event="firstQuartile">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214065&reid=519153651&arid=0&auid=&cn=firstQuartile&et=i&_cc=&tpos=0&async=0&init=1&iw=&uxnw=&uxss=&uxct=&metr=121 ]]>
+</Tracking>
+<Tracking event="midpoint">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214065&reid=519153651&arid=0&auid=&cn=midPoint&et=i&_cc=&tpos=0&async=0&init=1&iw=&uxnw=&uxss=&uxct=&metr=121 ]]>
+</Tracking>
+<Tracking event="thirdQuartile">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214065&reid=519153651&arid=0&auid=&cn=thirdQuartile&et=i&_cc=&tpos=0&async=0&init=1&iw=&uxnw=&uxss=&uxct=&metr=121 ]]>
+</Tracking>
+<Tracking event="mute">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214065&reid=519153651&arid=0&auid=&cn=_mute&et=s&_cc=&tpos=0&async=0 ]]>
+</Tracking>
+<Tracking event="unmute">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214065&reid=519153651&arid=0&auid=&cn=_un-mute&et=s&_cc=&tpos=0&async=0 ]]>
+</Tracking>
+<Tracking event="playerCollapse">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214065&reid=519153651&arid=0&auid=&cn=_collapse&et=s&_cc=&tpos=0&async=0 ]]>
+</Tracking>
+<Tracking event="playerExpand">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214065&reid=519153651&arid=0&auid=&cn=_expand&et=s&_cc=&tpos=0&async=0 ]]>
+</Tracking>
+<Tracking event="pause">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214065&reid=519153651&arid=0&auid=&cn=_pause&et=s&_cc=&tpos=0&async=0 ]]>
+</Tracking>
+<Tracking event="resume">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214065&reid=519153651&arid=0&auid=&cn=_resume&et=s&_cc=&tpos=0&async=0 ]]>
+</Tracking>
+<Tracking event="rewind">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214065&reid=519153651&arid=0&auid=&cn=_rewind&et=s&_cc=&tpos=0&async=0 ]]>
+</Tracking>
+<Tracking event="acceptInvitation">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214065&reid=519153651&arid=0&auid=&cn=_accept-invitation&et=s&_cc=&tpos=0&async=0 ]]>
+</Tracking>
+<Tracking event="close">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214065&reid=519153651&arid=0&auid=&cn=_close&et=s&_cc=&tpos=0&async=0 ]]>
+</Tracking>
+</TrackingEvents>
+<VideoClicks>
+<ClickTracking id="FWc_95214065.0">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214065&reid=519153651&arid=0&auid=&cn=defaultClick&et=c&_cc=&tpos=0&async=0 ]]>
+</ClickTracking>
+</VideoClicks>
+<MediaFiles>
+<MediaFile bitrate="50698" delivery="progressive" height="1080" id="519153651" type="application/mxf" width="1920">
+<![CDATA[ https://s1.fwmrm.net/m/1/381986/110/131284590/519153651/KOK_6sec_ERIKAS_GOLUBOVSKIS_YT_1705321278.mxf ]]>
+</MediaFile>
+</MediaFiles>
+</Linear>
+</Creative>
+</Creatives>
+</InLine>
+</Ad>
+<Ad id="95214067.140303974776832" sequence="3">
+<InLine>
+<AdSystem>FreeWheel</AdSystem>
+<AdTitle>Ad 6</AdTitle>
+<Error>
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214067&reid=519154264&arid=0&async=0&iw=&uxnw=&uxss=&uxct=&et=e&cn=[ERRORCODE] ]]>
+</Error>
+<Impression id="FWi_95214067.0">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214067&reid=519154264&arid=0&auid=&cn=defaultImpression&et=i&_cc=95214067,519154264,,,1784002507,1&tpos=0&async=0&iw=&uxnw=&uxss=&uxct=&metr=121&init=1&vcid2=3205728-344371-M ]]>
+</Impression>
+<Creatives>
+<Creative AdID="95214067" id="131284768">
+<Linear>
+<Duration>00:00:41</Duration>
+<TrackingEvents>
+<Tracking event="complete">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214067&reid=519154264&arid=0&auid=&cn=complete&et=i&_cc=&tpos=0&async=0&init=1&iw=&uxnw=&uxss=&uxct=&metr=121 ]]>
+</Tracking>
+<Tracking event="firstQuartile">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214067&reid=519154264&arid=0&auid=&cn=firstQuartile&et=i&_cc=&tpos=0&async=0&init=1&iw=&uxnw=&uxss=&uxct=&metr=121 ]]>
+</Tracking>
+<Tracking event="midpoint">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214067&reid=519154264&arid=0&auid=&cn=midPoint&et=i&_cc=&tpos=0&async=0&init=1&iw=&uxnw=&uxss=&uxct=&metr=121 ]]>
+</Tracking>
+<Tracking event="thirdQuartile">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214067&reid=519154264&arid=0&auid=&cn=thirdQuartile&et=i&_cc=&tpos=0&async=0&init=1&iw=&uxnw=&uxss=&uxct=&metr=121 ]]>
+</Tracking>
+<Tracking event="mute">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214067&reid=519154264&arid=0&auid=&cn=_mute&et=s&_cc=&tpos=0&async=0 ]]>
+</Tracking>
+<Tracking event="unmute">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214067&reid=519154264&arid=0&auid=&cn=_un-mute&et=s&_cc=&tpos=0&async=0 ]]>
+</Tracking>
+<Tracking event="playerCollapse">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214067&reid=519154264&arid=0&auid=&cn=_collapse&et=s&_cc=&tpos=0&async=0 ]]>
+</Tracking>
+<Tracking event="playerExpand">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214067&reid=519154264&arid=0&auid=&cn=_expand&et=s&_cc=&tpos=0&async=0 ]]>
+</Tracking>
+<Tracking event="pause">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214067&reid=519154264&arid=0&auid=&cn=_pause&et=s&_cc=&tpos=0&async=0 ]]>
+</Tracking>
+<Tracking event="resume">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214067&reid=519154264&arid=0&auid=&cn=_resume&et=s&_cc=&tpos=0&async=0 ]]>
+</Tracking>
+<Tracking event="rewind">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214067&reid=519154264&arid=0&auid=&cn=_rewind&et=s&_cc=&tpos=0&async=0 ]]>
+</Tracking>
+<Tracking event="acceptInvitation">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214067&reid=519154264&arid=0&auid=&cn=_accept-invitation&et=s&_cc=&tpos=0&async=0 ]]>
+</Tracking>
+<Tracking event="close">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214067&reid=519154264&arid=0&auid=&cn=_close&et=s&_cc=&tpos=0&async=0 ]]>
+</Tracking>
+</TrackingEvents>
+<VideoClicks>
+<ClickTracking id="FWc_95214067.0">
+<![CDATA[ https://5d422.v.fwmrm.net/ad/l/1?s=l03ab&n=381986%3B381986&t=1784002507396288757&f=262144&r=381986&adid=95214067&reid=519154264&arid=0&auid=&cn=defaultClick&et=c&_cc=&tpos=0&async=0 ]]>
+</ClickTracking>
+</VideoClicks>
+<MediaFiles>
+<MediaFile bitrate="52094" delivery="progressive" height="1080" id="519154264" type="application/mxf" width="1920">
+<![CDATA[ https://s1.fwmrm.net/m/1/381986/32/131284768/519154264/LV_Fresh_from_cinemas_1705321395.mxf ]]>
+</MediaFile>
+</MediaFiles>
+</Linear>
+</Creative>
+</Creatives>
+</InLine>
+</Ad>
+</VAST>
