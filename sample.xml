@@ -6,29 +6,29 @@
 			<AdSystem><![CDATA[Reviveadservermod.com]]></AdSystem>
 			<AdTitle><![CDATA[ad 2]]></AdTitle>
 			<Impression>
-				<![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&event=impression]]>
+				<![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&ds_id=e2e33333-ad34-469a-b255-94b95e4db263&event=impression]]>
 			</Impression>
 			<Creatives>
 				<Creative id="midroll-creative-1">
 					<Linear>
 						<Duration>00:00:33</Duration>
 						<TrackingEvents>
-							<Tracking event="start"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&event=start]]></Tracking>
-							<Tracking event="firstQuartile"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&event=firstquartile]]></Tracking>
-							<Tracking event="midpoint"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&event=midpoint]]></Tracking>
-							<Tracking event="thirdQuartile"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&event=thirdQuartile]]></Tracking>
-							<Tracking event="complete"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&event=complete]]></Tracking>
-							<Tracking event="pause"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&event=pause]]></Tracking>
-							<Tracking event="mute"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&event=mute]]></Tracking>
-							<Tracking event="fullscreen"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&event=fullscreen]]></Tracking>
-							<Tracking event="unmute"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&event=unmute]]></Tracking>
-							<Tracking event="closeLinear"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&event=closeLinear]]></Tracking>
-							<Tracking event="acceptInvitationLinear"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&event=acceptInvitationLinear]]></Tracking>
-							<Tracking event="skip"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&event=skip]]></Tracking>
-							<Tracking event="progress"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&event=progress]]></Tracking>
-							<Tracking event="exitFullscreen"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&event=exitFullscreen]]></Tracking>
-							<Tracking event="rewind"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&event=rewind]]></Tracking>
-							<Tracking event="resume"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&event=resume]]></Tracking>
+							<Tracking event="start"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&ds_id=e2e33333-ad34-469a-b255-94b95e4db263&event=start]]></Tracking>
+							<Tracking event="firstQuartile"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&ds_id=e2e33333-ad34-469a-b255-94b95e4db263&event=firstquartile]]></Tracking>
+							<Tracking event="midpoint"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&ds_id=e2e33333-ad34-469a-b255-94b95e4db263&event=midpoint]]></Tracking>
+							<Tracking event="thirdQuartile"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&ds_id=e2e33333-ad34-469a-b255-94b95e4db263&event=thirdQuartile]]></Tracking>
+							<Tracking event="complete"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&ds_id=e2e33333-ad34-469a-b255-94b95e4db263&event=complete]]></Tracking>
+							<Tracking event="pause"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&ds_id=e2e33333-ad34-469a-b255-94b95e4db263&event=pause]]></Tracking>
+							<Tracking event="mute"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&ds_id=e2e33333-ad34-469a-b255-94b95e4db263&event=mute]]></Tracking>
+							<Tracking event="fullscreen"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&ds_id=e2e33333-ad34-469a-b255-94b95e4db263&event=fullscreen]]></Tracking>
+							<Tracking event="unmute"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&ds_id=e2e33333-ad34-469a-b255-94b95e4db263&event=unmute]]></Tracking>
+							<Tracking event="closeLinear"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&ds_id=e2e33333-ad34-469a-b255-94b95e4db263&event=closeLinear]]></Tracking>
+							<Tracking event="acceptInvitationLinear"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&ds_id=e2e33333-ad34-469a-b255-94b95e4db263&event=acceptInvitationLinear]]></Tracking>
+							<Tracking event="skip"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&ds_id=e2e33333-ad34-469a-b255-94b95e4db263&event=skip]]></Tracking>
+							<Tracking event="progress"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&ds_id=e2e33333-ad34-469a-b255-94b95e4db263&event=progress]]></Tracking>
+							<Tracking event="exitFullscreen"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&ds_id=e2e33333-ad34-469a-b255-94b95e4db263&event=exitFullscreen]]></Tracking>
+							<Tracking event="rewind"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&ds_id=e2e33333-ad34-469a-b255-94b95e4db263&event=rewind]]></Tracking>
+							<Tracking event="resume"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=midroll-creative-1&campaign_id=midroll-campaign-1&placement_id=midroll-placement-1&ds_id=e2e33333-ad34-469a-b255-94b95e4db263&event=resume]]></Tracking>
 						</TrackingEvents>
 
 						<MediaFiles>
