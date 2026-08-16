@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VAST version="3.0">
+  <Ad id="3fe66d4d-4dd3-4518-b5ff-174e61233d8">
+    <InLine>
+      <AdSystem>Campaign Manager</AdSystem>
+      <AdTitle>Emirates - overlay</AdTitle>
+      <Impression><![CDATA[https://example.com/impression]]></Impression>
+      <Creatives>
+        <Creative id="3fe66d4d-4dd3-4518-b5ff-174e61233d8">
+          <NonLinearAds>
+            <NonLinear width="1920" height="1080" scalable="true" maintainAspectRatio="true">
+              <StaticResource creativeType="image/gif">
+                <![CDATA[https://ast.g-mana.online/bmedia-server/64ae20df1c5582bf124dfb79/creatives/3fe66d4d-4dd3-4518-b5ff-174e61233d80.gif]]>
+              </StaticResource>
+              <AdParameters>
+                <![CDATA[adrulesversion=2.1,campaignid=80dc050d-d962-4020-beb6-dd7576bba91d,fcapmode=campaign,repetitionpolicy=1,repeattime=0,fcapcount=100,fcapwindow=24,position=0,positionpriority=2,positionmode=preferred]]>
+              </AdParameters>
+            </NonLinear>
+          </NonLinearAds>
+        </Creative>
+      </Creatives>
+    </InLine>
+  </Ad>
+</VAST>
