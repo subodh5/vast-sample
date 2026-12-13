@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GMAN-7517 main test. Use with a 200s break. See README.md for expected results. -->
+<VAST xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="vast.xsd" version="3.0">
+    <Ad id="747659b8-9501-4400-8f71-6dece6b3a5e8">
+        <InLine>
+            <AdSystem><![CDATA[Campaign Manager]]></AdSystem>
+            <AdTitle><![CDATA[A P3 repeat after 40s (copy 1)]]></AdTitle>
+            <Impression><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=747659b8-9501-4400-8f71-6dece6b3a5e8&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=impression]]></Impression>
+            <Creatives>
+                <Creative id="747659b8-9501-4400-8f71-6dece6b3a5e8">
+                    <Linear>
+                        <Duration>00:00:30</Duration>
+                        <TrackingEvents>
+                            <Tracking event="start"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=747659b8-9501-4400-8f71-6dece6b3a5e8&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=start]]></Tracking>
+                            <Tracking event="firstQuartile"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=747659b8-9501-4400-8f71-6dece6b3a5e8&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=firstquartile]]></Tracking>
+                            <Tracking event="midpoint"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=747659b8-9501-4400-8f71-6dece6b3a5e8&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=midpoint]]></Tracking>
+                            <Tracking event="thirdQuartile"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=747659b8-9501-4400-8f71-6dece6b3a5e8&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=thirdquartile]]></Tracking>
+                            <Tracking event="complete"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=747659b8-9501-4400-8f71-6dece6b3a5e8&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=complete]]></Tracking>
+                        </TrackingEvents>
+                        <AdParameters><![CDATA[adrulesversion=2.1,campaignid=90b7a083-cf8a-4f10-99af-a6ee80952d93,fcapmode=creative,repetitionpolicy=3,repeattime=40,fcapcount=100,fcapwindow=24,position=0,positionpriority=0,positionmode=preferred]]></AdParameters>
+                        <MediaFiles>
+                            <MediaFile delivery="progressive" width="1920" height="1080" type="video/mp4" scalable="true" maintainAspectRatio="true"><![CDATA[https://ast.g-mana.online/bmedia-server/68174049b5cbc83ace6a8f93/creatives/747659b8-9501-4400-8f71-6dece6b3a5e8.mp4]]></MediaFile>
+                        </MediaFiles>
+                    </Linear>
+                </Creative>
+            </Creatives>
+        </InLine>
+    </Ad>
+    <Ad id="747659b8-9501-4400-8f71-6dece6b3a5e8">
+        <InLine>
+            <AdSystem><![CDATA[Campaign Manager]]></AdSystem>
+            <AdTitle><![CDATA[A P3 repeat after 40s (copy 2)]]></AdTitle>
+            <Impression><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=747659b8-9501-4400-8f71-6dece6b3a5e8&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=impression]]></Impression>
+            <Creatives>
+                <Creative id="747659b8-9501-4400-8f71-6dece6b3a5e8">
+                    <Linear>
+                        <Duration>00:00:30</Duration>
+                        <TrackingEvents>
+                            <Tracking event="start"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=747659b8-9501-4400-8f71-6dece6b3a5e8&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=start]]></Tracking>
+                            <Tracking event="firstQuartile"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=747659b8-9501-4400-8f71-6dece6b3a5e8&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=firstquartile]]></Tracking>
+                            <Tracking event="midpoint"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=747659b8-9501-4400-8f71-6dece6b3a5e8&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=midpoint]]></Tracking>
+                            <Tracking event="thirdQuartile"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=747659b8-9501-4400-8f71-6dece6b3a5e8&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=thirdquartile]]></Tracking>
+                            <Tracking event="complete"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=747659b8-9501-4400-8f71-6dece6b3a5e8&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=complete]]></Tracking>
+                        </TrackingEvents>
+                        <AdParameters><![CDATA[adrulesversion=2.1,campaignid=90b7a083-cf8a-4f10-99af-a6ee80952d93,fcapmode=creative,repetitionpolicy=3,repeattime=40,fcapcount=100,fcapwindow=24,position=0,positionpriority=0,positionmode=preferred]]></AdParameters>
+                        <MediaFiles>
+                            <MediaFile delivery="progressive" width="1920" height="1080" type="video/mp4" scalable="true" maintainAspectRatio="true"><![CDATA[https://ast.g-mana.online/bmedia-server/68174049b5cbc83ace6a8f93/creatives/747659b8-9501-4400-8f71-6dece6b3a5e8.mp4]]></MediaFile>
+                        </MediaFiles>
+                    </Linear>
+                </Creative>
+            </Creatives>
+        </InLine>
+    </Ad>
+    <Ad id="12bfb0d3-5bc5-4d4a-bd93-c73b6050a952">
+        <InLine>
+            <AdSystem><![CDATA[Campaign Manager]]></AdSystem>
+            <AdTitle><![CDATA[B P3 repeat after 600s (copy 1)]]></AdTitle>
+            <Impression><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=12bfb0d3-5bc5-4d4a-bd93-c73b6050a952&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=impression]]></Impression>
+            <Creatives>
+                <Creative id="12bfb0d3-5bc5-4d4a-bd93-c73b6050a952">
+                    <Linear>
+                        <Duration>00:00:30</Duration>
+                        <TrackingEvents>
+                            <Tracking event="start"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=12bfb0d3-5bc5-4d4a-bd93-c73b6050a952&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=start]]></Tracking>
+                            <Tracking event="firstQuartile"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=12bfb0d3-5bc5-4d4a-bd93-c73b6050a952&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=firstquartile]]></Tracking>
+                            <Tracking event="midpoint"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=12bfb0d3-5bc5-4d4a-bd93-c73b6050a952&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=midpoint]]></Tracking>
+                            <Tracking event="thirdQuartile"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=12bfb0d3-5bc5-4d4a-bd93-c73b6050a952&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=thirdquartile]]></Tracking>
+                            <Tracking event="complete"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=12bfb0d3-5bc5-4d4a-bd93-c73b6050a952&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=complete]]></Tracking>
+                        </TrackingEvents>
+                        <AdParameters><![CDATA[adrulesversion=2.1,campaignid=90b7a083-cf8a-4f10-99af-a6ee80952d93,fcapmode=creative,repetitionpolicy=3,repeattime=600,fcapcount=100,fcapwindow=24,position=0,positionpriority=0,positionmode=preferred]]></AdParameters>
+                        <MediaFiles>
+                            <MediaFile delivery="progressive" width="1920" height="1080" type="video/mp4" scalable="true" maintainAspectRatio="true"><![CDATA[https://ast.g-mana.online/bmedia-server/68174049b5cbc83ace6a8f93/creatives/12bfb0d3-5bc5-4d4a-bd93-c73b6050a952.mp4]]></MediaFile>
+                        </MediaFiles>
+                    </Linear>
+                </Creative>
+            </Creatives>
+        </InLine>
+    </Ad>
+    <Ad id="12bfb0d3-5bc5-4d4a-bd93-c73b6050a952">
+        <InLine>
+            <AdSystem><![CDATA[Campaign Manager]]></AdSystem>
+            <AdTitle><![CDATA[B P3 repeat after 600s (copy 2)]]></AdTitle>
+            <Impression><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=12bfb0d3-5bc5-4d4a-bd93-c73b6050a952&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=impression]]></Impression>
+            <Creatives>
+                <Creative id="12bfb0d3-5bc5-4d4a-bd93-c73b6050a952">
+                    <Linear>
+                        <Duration>00:00:30</Duration>
+                        <TrackingEvents>
+                            <Tracking event="start"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=12bfb0d3-5bc5-4d4a-bd93-c73b6050a952&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=start]]></Tracking>
+                            <Tracking event="firstQuartile"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=12bfb0d3-5bc5-4d4a-bd93-c73b6050a952&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=firstquartile]]></Tracking>
+                            <Tracking event="midpoint"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=12bfb0d3-5bc5-4d4a-bd93-c73b6050a952&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=midpoint]]></Tracking>
+                            <Tracking event="thirdQuartile"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=12bfb0d3-5bc5-4d4a-bd93-c73b6050a952&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=thirdquartile]]></Tracking>
+                            <Tracking event="complete"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=12bfb0d3-5bc5-4d4a-bd93-c73b6050a952&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=complete]]></Tracking>
+                        </TrackingEvents>
+                        <AdParameters><![CDATA[adrulesversion=2.1,campaignid=90b7a083-cf8a-4f10-99af-a6ee80952d93,fcapmode=creative,repetitionpolicy=3,repeattime=600,fcapcount=100,fcapwindow=24,position=0,positionpriority=0,positionmode=preferred]]></AdParameters>
+                        <MediaFiles>
+                            <MediaFile delivery="progressive" width="1920" height="1080" type="video/mp4" scalable="true" maintainAspectRatio="true"><![CDATA[https://ast.g-mana.online/bmedia-server/68174049b5cbc83ace6a8f93/creatives/12bfb0d3-5bc5-4d4a-bd93-c73b6050a952.mp4]]></MediaFile>
+                        </MediaFiles>
+                    </Linear>
+                </Creative>
+            </Creatives>
+        </InLine>
+    </Ad>
+    <Ad id="812b4cb3-d468-45bf-91c5-0c4b4a98edaa">
+        <InLine>
+            <AdSystem><![CDATA[Campaign Manager]]></AdSystem>
+            <AdTitle><![CDATA[D P2 never repeat (copy 1)]]></AdTitle>
+            <Impression><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=812b4cb3-d468-45bf-91c5-0c4b4a98edaa&campaign_id=4bded771-820f-4429-a2d2-47ab5f0bcf8b&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=impression]]></Impression>
+            <Creatives>
+                <Creative id="812b4cb3-d468-45bf-91c5-0c4b4a98edaa">
+                    <Linear>
+                        <Duration>00:00:30</Duration>
+                        <TrackingEvents>
+                            <Tracking event="start"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=812b4cb3-d468-45bf-91c5-0c4b4a98edaa&campaign_id=4bded771-820f-4429-a2d2-47ab5f0bcf8b&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=start]]></Tracking>
+                            <Tracking event="firstQuartile"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=812b4cb3-d468-45bf-91c5-0c4b4a98edaa&campaign_id=4bded771-820f-4429-a2d2-47ab5f0bcf8b&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=firstquartile]]></Tracking>
+                            <Tracking event="midpoint"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=812b4cb3-d468-45bf-91c5-0c4b4a98edaa&campaign_id=4bded771-820f-4429-a2d2-47ab5f0bcf8b&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=midpoint]]></Tracking>
+                            <Tracking event="thirdQuartile"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=812b4cb3-d468-45bf-91c5-0c4b4a98edaa&campaign_id=4bded771-820f-4429-a2d2-47ab5f0bcf8b&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=thirdquartile]]></Tracking>
+                            <Tracking event="complete"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=812b4cb3-d468-45bf-91c5-0c4b4a98edaa&campaign_id=4bded771-820f-4429-a2d2-47ab5f0bcf8b&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=complete]]></Tracking>
+                        </TrackingEvents>
+                        <AdParameters><![CDATA[adrulesversion=2.1,campaignid=4bded771-820f-4429-a2d2-47ab5f0bcf8b,fcapmode=creative,repetitionpolicy=2,repeattime=0,fcapcount=100,fcapwindow=24,position=0,positionpriority=0,positionmode=preferred]]></AdParameters>
+                        <MediaFiles>
+                            <MediaFile delivery="progressive" width="1920" height="1080" type="video/mp4" scalable="true" maintainAspectRatio="true"><![CDATA[https://ast.g-mana.online/bmedia-server/68174049b5cbc83ace6a8f93/creatives/812b4cb3-d468-45bf-91c5-0c4b4a98edaa.mp4]]></MediaFile>
+                        </MediaFiles>
+                    </Linear>
+                </Creative>
+            </Creatives>
+        </InLine>
+    </Ad>
+    <Ad id="812b4cb3-d468-45bf-91c5-0c4b4a98edaa">
+        <InLine>
+            <AdSystem><![CDATA[Campaign Manager]]></AdSystem>
+            <AdTitle><![CDATA[D P2 never repeat (copy 2)]]></AdTitle>
+            <Impression><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=812b4cb3-d468-45bf-91c5-0c4b4a98edaa&campaign_id=4bded771-820f-4429-a2d2-47ab5f0bcf8b&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=impression]]></Impression>
+            <Creatives>
+                <Creative id="812b4cb3-d468-45bf-91c5-0c4b4a98edaa">
+                    <Linear>
+                        <Duration>00:00:30</Duration>
+                        <TrackingEvents>
+                            <Tracking event="start"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=812b4cb3-d468-45bf-91c5-0c4b4a98edaa&campaign_id=4bded771-820f-4429-a2d2-47ab5f0bcf8b&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=start]]></Tracking>
+                            <Tracking event="firstQuartile"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=812b4cb3-d468-45bf-91c5-0c4b4a98edaa&campaign_id=4bded771-820f-4429-a2d2-47ab5f0bcf8b&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=firstquartile]]></Tracking>
+                            <Tracking event="midpoint"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=812b4cb3-d468-45bf-91c5-0c4b4a98edaa&campaign_id=4bded771-820f-4429-a2d2-47ab5f0bcf8b&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=midpoint]]></Tracking>
+                            <Tracking event="thirdQuartile"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=812b4cb3-d468-45bf-91c5-0c4b4a98edaa&campaign_id=4bded771-820f-4429-a2d2-47ab5f0bcf8b&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=thirdquartile]]></Tracking>
+                            <Tracking event="complete"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=812b4cb3-d468-45bf-91c5-0c4b4a98edaa&campaign_id=4bded771-820f-4429-a2d2-47ab5f0bcf8b&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=complete]]></Tracking>
+                        </TrackingEvents>
+                        <AdParameters><![CDATA[adrulesversion=2.1,campaignid=4bded771-820f-4429-a2d2-47ab5f0bcf8b,fcapmode=creative,repetitionpolicy=2,repeattime=0,fcapcount=100,fcapwindow=24,position=0,positionpriority=0,positionmode=preferred]]></AdParameters>
+                        <MediaFiles>
+                            <MediaFile delivery="progressive" width="1920" height="1080" type="video/mp4" scalable="true" maintainAspectRatio="true"><![CDATA[https://ast.g-mana.online/bmedia-server/68174049b5cbc83ace6a8f93/creatives/812b4cb3-d468-45bf-91c5-0c4b4a98edaa.mp4]]></MediaFile>
+                        </MediaFiles>
+                    </Linear>
+                </Creative>
+            </Creatives>
+        </InLine>
+    </Ad>
+    <Ad id="1dddc9ec-c2c5-4c3a-aac5-77677d1bb4df">
+        <InLine>
+            <AdSystem><![CDATA[Campaign Manager]]></AdSystem>
+            <AdTitle><![CDATA[E1 P0 brand-x]]></AdTitle>
+            <Impression><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=1dddc9ec-c2c5-4c3a-aac5-77677d1bb4df&campaign_id=e1ec575f-6f13-40cb-82e3-3a00392fe4ce&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=impression]]></Impression>
+            <Creatives>
+                <Creative id="1dddc9ec-c2c5-4c3a-aac5-77677d1bb4df">
+                    <Linear>
+                        <Duration>00:00:15</Duration>
+                        <TrackingEvents>
+                            <Tracking event="start"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=1dddc9ec-c2c5-4c3a-aac5-77677d1bb4df&campaign_id=e1ec575f-6f13-40cb-82e3-3a00392fe4ce&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=start]]></Tracking>
+                            <Tracking event="firstQuartile"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=1dddc9ec-c2c5-4c3a-aac5-77677d1bb4df&campaign_id=e1ec575f-6f13-40cb-82e3-3a00392fe4ce&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=firstquartile]]></Tracking>
+                            <Tracking event="midpoint"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=1dddc9ec-c2c5-4c3a-aac5-77677d1bb4df&campaign_id=e1ec575f-6f13-40cb-82e3-3a00392fe4ce&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=midpoint]]></Tracking>
+                            <Tracking event="thirdQuartile"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=1dddc9ec-c2c5-4c3a-aac5-77677d1bb4df&campaign_id=e1ec575f-6f13-40cb-82e3-3a00392fe4ce&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=thirdquartile]]></Tracking>
+                            <Tracking event="complete"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=1dddc9ec-c2c5-4c3a-aac5-77677d1bb4df&campaign_id=e1ec575f-6f13-40cb-82e3-3a00392fe4ce&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=complete]]></Tracking>
+                        </TrackingEvents>
+                        <AdParameters><![CDATA[adrulesversion=2.1,campaignid=e1ec575f-6f13-40cb-82e3-3a00392fe4ce,fcapmode=creative,repetitionpolicy=0,repeattime=0,fcapcount=100,fcapwindow=24,position=0,positionpriority=0,positionmode=preferred,brandid=gman7517-brand-x]]></AdParameters>
+                        <MediaFiles>
+                            <MediaFile delivery="progressive" width="1920" height="1080" type="video/mp4" scalable="true" maintainAspectRatio="true"><![CDATA[https://ast.g-mana.online/bmedia-server/68174049b5cbc83ace6a8f93/creatives/1dddc9ec-c2c5-4c3a-aac5-77677d1bb4df.mp4]]></MediaFile>
+                        </MediaFiles>
+                    </Linear>
+                </Creative>
+            </Creatives>
+        </InLine>
+    </Ad>
+    <Ad id="6409e38f-cc6d-4d71-8deb-45262b0386e5">
+        <InLine>
+            <AdSystem><![CDATA[Campaign Manager]]></AdSystem>
+            <AdTitle><![CDATA[E2 P0 brand-x]]></AdTitle>
+            <Impression><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=6409e38f-cc6d-4d71-8deb-45262b0386e5&campaign_id=d5d02138-080d-497a-900a-c3fa583e2edb&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=impression]]></Impression>
+            <Creatives>
+                <Creative id="6409e38f-cc6d-4d71-8deb-45262b0386e5">
+                    <Linear>
+                        <Duration>00:00:15</Duration>
+                        <TrackingEvents>
+                            <Tracking event="start"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=6409e38f-cc6d-4d71-8deb-45262b0386e5&campaign_id=d5d02138-080d-497a-900a-c3fa583e2edb&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=start]]></Tracking>
+                            <Tracking event="firstQuartile"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=6409e38f-cc6d-4d71-8deb-45262b0386e5&campaign_id=d5d02138-080d-497a-900a-c3fa583e2edb&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=firstquartile]]></Tracking>
+                            <Tracking event="midpoint"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=6409e38f-cc6d-4d71-8deb-45262b0386e5&campaign_id=d5d02138-080d-497a-900a-c3fa583e2edb&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=midpoint]]></Tracking>
+                            <Tracking event="thirdQuartile"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=6409e38f-cc6d-4d71-8deb-45262b0386e5&campaign_id=d5d02138-080d-497a-900a-c3fa583e2edb&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=thirdquartile]]></Tracking>
+                            <Tracking event="complete"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=6409e38f-cc6d-4d71-8deb-45262b0386e5&campaign_id=d5d02138-080d-497a-900a-c3fa583e2edb&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=complete]]></Tracking>
+                        </TrackingEvents>
+                        <AdParameters><![CDATA[adrulesversion=2.1,campaignid=d5d02138-080d-497a-900a-c3fa583e2edb,fcapmode=creative,repetitionpolicy=0,repeattime=0,fcapcount=100,fcapwindow=24,position=0,positionpriority=0,positionmode=preferred,brandid=gman7517-brand-x]]></AdParameters>
+                        <MediaFiles>
+                            <MediaFile delivery="progressive" width="1920" height="1080" type="video/mp4" scalable="true" maintainAspectRatio="true"><![CDATA[https://ast.g-mana.online/bmedia-server/68174049b5cbc83ace6a8f93/creatives/6409e38f-cc6d-4d71-8deb-45262b0386e5.mp4]]></MediaFile>
+                        </MediaFiles>
+                    </Linear>
+                </Creative>
+            </Creatives>
+        </InLine>
+    </Ad>
+    <Ad id="930ba119-6c23-4909-9574-a797834efb26">
+        <InLine>
+            <AdSystem><![CDATA[Campaign Manager]]></AdSystem>
+            <AdTitle><![CDATA[C P1 avoid back-to-back (copy 1)]]></AdTitle>
+            <Impression><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=930ba119-6c23-4909-9574-a797834efb26&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=impression]]></Impression>
+            <Creatives>
+                <Creative id="930ba119-6c23-4909-9574-a797834efb26">
+                    <Linear>
+                        <Duration>00:00:10</Duration>
+                        <TrackingEvents>
+                            <Tracking event="start"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=930ba119-6c23-4909-9574-a797834efb26&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=start]]></Tracking>
+                            <Tracking event="firstQuartile"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=930ba119-6c23-4909-9574-a797834efb26&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=firstquartile]]></Tracking>
+                            <Tracking event="midpoint"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=930ba119-6c23-4909-9574-a797834efb26&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=midpoint]]></Tracking>
+                            <Tracking event="thirdQuartile"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=930ba119-6c23-4909-9574-a797834efb26&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=thirdquartile]]></Tracking>
+                            <Tracking event="complete"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=930ba119-6c23-4909-9574-a797834efb26&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=complete]]></Tracking>
+                        </TrackingEvents>
+                        <AdParameters><![CDATA[adrulesversion=2.1,campaignid=90b7a083-cf8a-4f10-99af-a6ee80952d93,fcapmode=creative,repetitionpolicy=1,repeattime=0,fcapcount=100,fcapwindow=24,position=0,positionpriority=0,positionmode=preferred]]></AdParameters>
+                        <MediaFiles>
+                            <MediaFile delivery="progressive" width="1920" height="1080" type="video/mp4" scalable="true" maintainAspectRatio="true"><![CDATA[https://ast.g-mana.online/bmedia-server/68174049b5cbc83ace6a8f93/creatives/930ba119-6c23-4909-9574-a797834efb26.mp4]]></MediaFile>
+                        </MediaFiles>
+                    </Linear>
+                </Creative>
+            </Creatives>
+        </InLine>
+    </Ad>
+    <Ad id="930ba119-6c23-4909-9574-a797834efb26">
+        <InLine>
+            <AdSystem><![CDATA[Campaign Manager]]></AdSystem>
+            <AdTitle><![CDATA[C P1 avoid back-to-back (copy 2)]]></AdTitle>
+            <Impression><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=930ba119-6c23-4909-9574-a797834efb26&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=impression]]></Impression>
+            <Creatives>
+                <Creative id="930ba119-6c23-4909-9574-a797834efb26">
+                    <Linear>
+                        <Duration>00:00:10</Duration>
+                        <TrackingEvents>
+                            <Tracking event="start"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=930ba119-6c23-4909-9574-a797834efb26&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=start]]></Tracking>
+                            <Tracking event="firstQuartile"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=930ba119-6c23-4909-9574-a797834efb26&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=firstquartile]]></Tracking>
+                            <Tracking event="midpoint"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=930ba119-6c23-4909-9574-a797834efb26&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=midpoint]]></Tracking>
+                            <Tracking event="thirdQuartile"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=930ba119-6c23-4909-9574-a797834efb26&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=thirdquartile]]></Tracking>
+                            <Tracking event="complete"><![CDATA[https://podfusion.g-mana.live/media-server/event?type=pod&creative_id=930ba119-6c23-4909-9574-a797834efb26&campaign_id=90b7a083-cf8a-4f10-99af-a6ee80952d93&placement_id=2e3850ea-77ac-4ca8-ace8-9e93e9de321c&event=complete]]></Tracking>
+                        </TrackingEvents>
+                        <AdParameters><![CDATA[adrulesversion=2.1,campaignid=90b7a083-cf8a-4f10-99af-a6ee80952d93,fcapmode=creative,repetitionpolicy=1,repeattime=0,fcapcount=100,fcapwindow=24,position=0,positionpriority=0,positionmode=preferred]]></AdParameters>
+                        <MediaFiles>
+                            <MediaFile delivery="progressive" width="1920" height="1080" type="video/mp4" scalable="true" maintainAspectRatio="true"><![CDATA[https://ast.g-mana.online/bmedia-server/68174049b5cbc83ace6a8f93/creatives/930ba119-6c23-4909-9574-a797834efb26.mp4]]></MediaFile>
+                        </MediaFiles>
+                    </Linear>
+                </Creative>
+            </Creatives>
+        </InLine>
+    </Ad>
+</VAST>
